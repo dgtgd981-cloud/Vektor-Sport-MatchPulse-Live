@@ -1,0 +1,8 @@
+{
+  "name": "Vektor Sport — MatchPulse Live",
+  "description": "Signaux sportifs en direct, flux 1xBet, actualités Flashscore, analyses IA avec Léa, marchés FIFA virtuels, TVbet et formules VIP.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
